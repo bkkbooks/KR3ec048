@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ec048/v1
 canonical_location: https://kanripo.org/bkk/KR3ec048/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 神農本草經百種錄
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ec048_000.yaml, hash: 'sha256:034a97a4479ae23434d4004bd514da150d235378aaaf03b53f325ed4baa0884a'}
+  - {seq: 0, filename: KR3ec048_000.yaml, hash: 'sha256:a5811d33769e08725fb02f5ce6d7a2ab5f4429ef5a8612d8da3d95f312d27d42'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ec048_000.markers.yaml, hash: 'sha256:146141db98f1ba08072f954531e939611d953e567cd8a169409b179987ce737e'}
+  - {seq: 0, role: markers, filename: assets/KR3ec048_000.markers.yaml, hash: 'sha256:9035cddddda1f61036b8f63667e24c99e263200f77ae9cd719126ab97cbd766b'}
 table_of_contents:
 - ref:
     seq: 0
@@ -1071,4 +1071,7 @@ table_of_contents:
   label: 桃核仁
   type: section
   level: 2
-hash: sha256:97c8516b6ddae6178427cdb4afc3b94a51a95237177fe76d785aba97efb3a19e
+hash: sha256:1ebfbfd7e84dfc38dfadec8604561176b996fc0e4f87790005defa2775b8f0e6
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
